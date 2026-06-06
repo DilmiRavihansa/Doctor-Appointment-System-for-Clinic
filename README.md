@@ -126,9 +126,9 @@ Email/SMS appointment notifications
 Admin analytics dashboard
 👨‍💻 Developer
 
-Shehan Harsha Kumara
+Dilmi Ravihansa
 
-GitHub: ShehanHarshaKumara
+GitHub: Dilmi Ravihansa
 
 📄 License
 
